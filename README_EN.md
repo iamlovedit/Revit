@@ -1,5 +1,7 @@
 # 🧩 Revit Installation Package Download Links
 
+[简体中文](./README.md)
+
 ## 🌐 Official Website
 
 Visit the [official website](https://revit.youngala.com) to get more Revit secondary development resources
@@ -11,6 +13,19 @@ Copy the corresponding link to your browser's address bar to download. After all
 ## 🤝 Contribute Official Download Links
 
 If you find new Autodesk official download links, patch links, or broken links, contributions are welcome through Issues or Pull Requests. Please provide links from Autodesk official domains when possible and include the matching Revit version and patch version.
+
+## 📥 Quick downloads: Revit updates (Windows)
+
+For full update history, see the sections for each release below.
+
+| Revit release | Update | Official download |
+| --- | --- | --- |
+| 2027 | 2027.4.0 | [Revit_2027_4_0.exe](https://up1.autodesk.com/prd/2027/RVT/DEDF2A63-8024-3AAC-8ED0-2371AED865AE/Revit_2027_4_0.exe) |
+| 2026 | 2026.5.1 | [Revit_2026_5_1.exe](https://up1.autodesk.com/prd/2026/RVT/797BF334-A31D-3ADD-BD07-6E1D12CDA468/Revit_2026_5_1.exe) |
+| 2025 | 2025.5.1 | [Revit_2025_5_1.exe](https://up1.autodesk.com/prd/2025/RVT/C456C79D-6294-3CC6-AD7B-3D73C9F3FD5D/Revit_2025_5_1.exe) |
+| 2024 | 2024.3.6 | [Revit_2024_3_6.exe](https://up1.autodesk.com/prd/2024/RVT/39BF1BBE-604B-37ED-B56D-F5C431A6ED3E/Revit_2024_3_6.exe) |
+
+[Autodesk: Find your Revit update by build number](https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/How-to-tie-the-Build-number-with-the-Revit-update.html)
 
 ## Revit2027
 
