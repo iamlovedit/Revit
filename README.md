@@ -14,6 +14,19 @@
 
 如果你发现新的 Autodesk 官方下载链接、补丁链接，或某个链接已经失效，欢迎提交 Issue 或 Pull Request。请尽量提供来自 Autodesk 官方域名的链接，并注明对应的 Revit 版本与补丁版本。
 
+## 📥 Revit 补丁快捷下载（Windows）
+
+历次补丁见下方各主版本章节。
+
+| Revit 主版本 | 补丁版本 | 官方下载 |
+| --- | --- | --- |
+| 2027 | 2027.4.0 | [Revit_2027_4_0.exe](https://up1.autodesk.com/prd/2027/RVT/DEDF2A63-8024-3AAC-8ED0-2371AED865AE/Revit_2027_4_0.exe) |
+| 2026 | 2026.5.1 | [Revit_2026_5_1.exe](https://up1.autodesk.com/prd/2026/RVT/797BF334-A31D-3ADD-BD07-6E1D12CDA468/Revit_2026_5_1.exe) |
+| 2025 | 2025.5.1 | [Revit_2025_5_1.exe](https://up1.autodesk.com/prd/2025/RVT/C456C79D-6294-3CC6-AD7B-3D73C9F3FD5D/Revit_2025_5_1.exe) |
+| 2024 | 2024.3.6 | [Revit_2024_3_6.exe](https://up1.autodesk.com/prd/2024/RVT/39BF1BBE-604B-37ED-B56D-F5C431A6ED3E/Revit_2024_3_6.exe) |
+
+[Autodesk 官方：按构建号查询 Revit 补丁版本](https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/How-to-tie-the-Build-number-with-the-Revit-update.html)
+
 ## Revit2027
 
 ### 安装包
