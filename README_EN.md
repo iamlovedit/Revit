@@ -198,6 +198,7 @@ For full update history, see the sections for each release below.
 | Spain | [Download](https://up1.autodesk.com/prd/2026/RVT/E3FC6965-4C63-354A-B6FF-61C170E725D6/RVTCPESP.exe) |
 | Russia (GEN) | [Download](https://up1.autodesk.com/prd/2026/RVT/CB9CB5B2-A7C6-32A5-8A1A-07FFA7CA05E0/RVTCPGENRUS.exe) |
 | Russia | [Download](https://up1.autodesk.com/prd/2026/RVT/2C277C61-2ED7-3B21-BD23-7525AC8B9BD6/RVTCPRUS.exe) |
+| US English Residential Content Pack v2 (Imperial) | [Download](https://up1.autodesk.com/prd/2026/RVT/D29D9CC1-2650-36CF-8B89-B14957529A68/RVTCPENURES.exe) · [Release notes](https://help.autodesk.com/cloudhelp/2026/ENU/RevitReleaseNotes/files/RevitReleaseNotes_2026updates_html.html#content-pack-updates) |
 
 ## Revit2025
 
