@@ -198,6 +198,7 @@
 | 西班牙 | [下载](https://up1.autodesk.com/prd/2026/RVT/E3FC6965-4C63-354A-B6FF-61C170E725D6/RVTCPESP.exe) |
 | 俄罗斯(GEN) | [下载](https://up1.autodesk.com/prd/2026/RVT/CB9CB5B2-A7C6-32A5-8A1A-07FFA7CA05E0/RVTCPGENRUS.exe) |
 | 俄罗斯 | [下载](https://up1.autodesk.com/prd/2026/RVT/2C277C61-2ED7-3B21-BD23-7525AC8B9BD6/RVTCPRUS.exe) |
+| 美国英语住宅族库 v2（英制） | [下载](https://up1.autodesk.com/prd/2026/RVT/D29D9CC1-2650-36CF-8B89-B14957529A68/RVTCPENURES.exe) · [官方说明](https://help.autodesk.com/cloudhelp/2026/ENU/RevitReleaseNotes/files/RevitReleaseNotes_2026updates_html.html#content-pack-updates) |
 
 ## Revit2025
 
