@@ -1020,3 +1020,7 @@ For full update history, see the sections for each release below.
 ## Revit2014
 
 - ~~[Autodesk_Revit_2014_English_Win_32-64bit_dlm.sfx.exe](http://trial2.autodesk.com/SWDLDNET3/2014/RVT/DLM/Autodesk_Revit_2014_English_Win_32-64bit_dlm.sfx.exe)~~
+
+## License
+
+The repository author’s own download index and documentation are licensed under [MITNC-1.0](./LICENSE). Autodesk software, installers, updates, trademarks, and other third-party materials are excluded and remain subject to their respective licenses and rights.
