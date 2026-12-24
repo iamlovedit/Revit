@@ -1020,3 +1020,7 @@
 ## Revit2014
 
 - ~~[Autodesk_Revit_2014_English_Win_32-64bit_dlm.sfx.exe](http://trial2.autodesk.com/SWDLDNET3/2014/RVT/DLM/Autodesk_Revit_2014_English_Win_32-64bit_dlm.sfx.exe)~~
+
+## 许可证
+
+本仓库作者自有的下载索引和文档采用 [MITNC-1.0](./LICENSE) 许可证。Autodesk 软件、安装包、更新补丁、商标及其他第三方材料不在此许可证授权范围内，仍受其各自许可及权利约束。
